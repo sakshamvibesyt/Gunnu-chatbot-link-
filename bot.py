@@ -15,7 +15,7 @@ BASE_DIR = Path(__file__).resolve().parent
 # Keep credentials private. Update them here when rotating keys.
 # ================================================================
 BOT_NAME = "gunnu"
-BOT_TOKEN = "8985420845:AAFqkUcLj8WrOUixw6WV6dlsNLoZToFUcT8"
+BOT_TOKEN = "8985420845:AAFZmV1OAA5LL6f-mdutvL2tswwh10J8nNg"
 BOT_USERNAME = "Gunnuaibot"
 DATABASE_NAME = "gunnuaibot_db"
 GROQ_API_KEY = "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"
@@ -28,8 +28,8 @@ OWNER_LINK = "https://t.me/drama_404x"
 START_IMG_URL = "https://i.ibb.co/KRdfV59/4027f92d-d204-4942-af78-0fb6319cca61.jpg"
 START_STICKER_FILE_ID = "CAACAgUAAxkBAAFWmh5q3BSh3CaSFrEN2esOgyHquycXPgACKBcAAjpOGVSmWU36hFlrwD0E"
 SUDO_IDS = "9036427381"
-SUPPORT_CHANNEL_LINK = "https://t.me/drama_fonts"
-SUPPORT_CHAT_LINK = "https://t.me/+x24Rw4FnADQwNDE1"
+SUPPORT_CHANNEL_LINK = "https://t.me/DramaxAbout"
+SUPPORT_CHAT_LINK = "https://t.me/+XinwhTorHMQ5MjJh"
 TARGET_URL = "https://sem-kittubot-mstx.onrender.com/health"
 
 # All values are exported to the embedded original application's environment.
